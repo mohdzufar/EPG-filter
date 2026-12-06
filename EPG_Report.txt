@@ -8,8 +8,8 @@ Playlist Summary:
   Duplicate tvg-ids (case-sensitive) : 0
 
 EPG Matching:
-  Channels found in EPG         : 184
-  Channels NOT found            : 26
+  Channels found in EPG         : 185
+  Channels NOT found            : 25
 
 --------------------------------------------------------------------------------
 FOUND CHANNELS (with EPG data)
@@ -54,7 +54,7 @@ Channel 8                     492894                                            
 Channel U                     492864                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 Cinemax                       Cinemax.HD.us2                                      https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 CNA                           CNA.sg                                              https://iptv-epg.org/files/epg-sg.xml.gz, https://www.open-epg.com/files/singapore.xml.gz      
-Crunchyroll                   Crunchyroll.us                                      https://iptv-epg.org/files/epg-us.xml.gz, https://www.open-epg.com/files/unitedstates.xml.gz   
+Crunchyroll                   Crunchyroll.us                                      https://iptv-epg.org/files/epg-us.xml.gz                                                       
 Dewan Negara                  DewanNegara.my                                      https://raw.githubusercontent.com/Jerrie-Aries/EPG/refs/heads/master/epg.xml                   
 Dewan Rakyat                  DewanRakyat.my                                      https://raw.githubusercontent.com/Jerrie-Aries/EPG/refs/heads/master/epg.xml                   
 Didik TV                      DidikTVKPM.my                                       https://raw.githubusercontent.com/Jerrie-Aries/EPG/refs/heads/master/epg.xml                   
@@ -129,6 +129,7 @@ Oh My Ceria!                  OhMyCeria                                         
 Okey TV                       370134                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 Paramount Movie Channel       ParamountMovieChannel.pluto                         https://iptv-epg.org/files/epg-us.xml.gz                                                       
 PGA Tour                      PGATOUR.pluto                                       https://iptv-epg.org/files/epg-us.xml.gz                                                       
+Pro Fight League              PFLMMA.us                                           https://www.open-epg.com/files/unitedstates.xml.gz                                             
 Quran (Mecca)                 524012                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 Rakuten Top Movies UK         GB2600018PD                                         https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
 Real Madrid TV                RealMadridTV.es                                     https://iptv-epg.org/files/epg-es.xml.gz, https://www.open-epg.com/files/spain.xml.gz          
@@ -216,7 +217,6 @@ KPOP Mix                       KpopMix.ar
 meWATCH LIVE 1                 meWATCHLIVE1.sg             
 Music Japan                    MusicJapanTV.jp             
 One Golf                       OneGolf.pk                  
-Pro Fight League               PFLMMA.us                   
 RTM Fitrah                     479449                      
 RTM World                      547581                      
 Salam Baitullah 2026           SalamBaitullahTV.my         
