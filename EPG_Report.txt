@@ -8,8 +8,8 @@ Playlist Summary:
   Duplicate tvg-ids (case-sensitive) : 0
 
 EPG Matching:
-  Channels found in EPG         : 185
-  Channels NOT found            : 25
+  Channels found in EPG         : 183
+  Channels NOT found            : 27
 
 --------------------------------------------------------------------------------
 FOUND CHANNELS (with EPG data)
@@ -45,7 +45,6 @@ Berita RTM                    370132                                            
 Bernama                       1835                                                https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 Billiard TV                   BilliardTV.us                                       https://iptv-epg.org/files/epg-us.xml.gz, https://www.open-epg.com/files/unitedstates.xml.gz   
 Bob Ross Channel              CABC2300015UM                                       https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
-Bollywood                     Bollywood.ro                                        https://iptv-epg.org/files/epg-ro.xml.gz                                                       
 Bollywood Classic             BollywoodClasic.ro                                  https://iptv-epg.org/files/epg-ro.xml.gz, https://www.open-epg.com/files/romania.xml.gz        
 Cartoon Network               Cartoon.Network.HD.us2                              https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 CBS News 24/7                 464941                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
@@ -78,6 +77,7 @@ Goal TV                       Goal.ca                                           
 Golf Channel                  GolfChannel.us                                      https://iptv-epg.org/files/epg-us.xml.gz, https://www.open-epg.com/files/unitedstates.xml.gz   
 Golf Television               IT4200001D8                                         https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
 GolfNetwork                   IN400057EZ                                          https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
+GolfNetwork Japan             GolfNetwork.jp                                      https://www.open-epg.com/files/japan.xml.gz                                                    
 Hallmark Channel              Hallmark.Channel.HD.us2                             https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 HBO                           HBO.East.us2                                        https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 HBO 2                         HBO.West.us2                                        https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
@@ -112,7 +112,6 @@ Movie Sphere Aus              538953                                            
 Movie Sphere by Lionsgate     645e7828e1979c00087b75b4                            https://i.mjh.nz/PlutoTV/all.xml.gz                                                            
 Movie Sphere by Lionsgate 2   64a3d96f060e830008af6745                            https://i.mjh.nz/PlutoTV/all.xml.gz                                                            
 Movie Sphere UK               GBBA33000557H                                       https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
-Music India                   MusicIndia.uk                                       https://iptv-epg.org/files/epg-gb.xml.gz                                                       
 MyTime Movie Network          MyTimeMovieNetwork.us                               https://iptv-epg.org/files/epg-us.xml.gz, https://www.open-epg.com/files/unitedstates.xml.gz   
 NatureTime                    GB2100004H5                                         https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
 NBC News Now                  NBCNewsNow.us                                       https://iptv-epg.org/files/epg-us.xml.gz                                                       
@@ -147,7 +146,6 @@ RTM Snap                      548887                                            
 RTM Sukan                     370133                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 RTM TV1                       3683                                                https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 RTM TV2                       370135                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
-SBS_Golf                      SBSGolf.kr                                          https://iptv-epg.org/files/epg-kr.xml.gz                                                       
 SBS_Golf_2                    SBS.Golf2.kr                                        https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 Series K Drama                ES200040YF                                          https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
 Series K Legacy               GB200093HQ                                          https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
@@ -208,18 +206,20 @@ MISSING CHANNELS (have tvg-id but no EPG data)
 Channel Name                   ID                          
 -----------------------------------------------------------
 Bein Xtra 2                    beINSportsXtra2.qa          
+Bollywood                      Bollywood.ro                
 CCTV-Golf & Tennis             CCTVGolfTennis.cn           
 Golf Channel (Latin America)   GolfChannelLatinAmerica.us  
 Golf Kingdom                   30AGolfKingdom.us           
-GolfNetwork Japan              GolfNetwork.jp              
 GolfPass                       PK24.us                     
 KPOP Mix                       KpopMix.ar                  
 meWATCH LIVE 1                 meWATCHLIVE1.sg             
+Music India                    MusicIndia.uk               
 Music Japan                    MusicJapanTV.jp             
 One Golf                       OneGolf.pk                  
 RTM Fitrah                     479449                      
 RTM World                      547581                      
 Salam Baitullah 2026           SalamBaitullahTV.my         
+SBS_Golf                       SBSGolf.kr                  
 SelangorTV                     SelangorTV.my               
 Sky Sports Arena               Sky Sport Arena.it          
 Song TV                        SongTV.id                   
