@@ -8,8 +8,8 @@ Playlist Summary:
   Duplicate tvg-ids (case-sensitive) : 0
 
 EPG Matching:
-  Channels found in EPG         : 183
-  Channels NOT found            : 27
+  Channels found in EPG         : 184
+  Channels NOT found            : 26
 
 --------------------------------------------------------------------------------
 FOUND CHANNELS (with EPG data)
@@ -146,6 +146,7 @@ RTM Snap                      548887                                            
 RTM Sukan                     370133                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 RTM TV1                       3683                                                https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 RTM TV2                       370135                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
+SBS_Golf                      SBSGolf.kr                                          https://iptv-epg.org/files/epg-kr.xml.gz                                                       
 SBS_Golf_2                    SBS.Golf2.kr                                        https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 Series K Drama                ES200040YF                                          https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
 Series K Legacy               GB200093HQ                                          https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
@@ -219,7 +220,6 @@ One Golf                       OneGolf.pk
 RTM Fitrah                     479449                      
 RTM World                      547581                      
 Salam Baitullah 2026           SalamBaitullahTV.my         
-SBS_Golf                       SBSGolf.kr                  
 SelangorTV                     SelangorTV.my               
 Sky Sports Arena               Sky Sport Arena.it          
 Song TV                        SongTV.id                   
