@@ -8,8 +8,8 @@ Playlist Summary:
   Duplicate tvg-ids (case-sensitive) : 0
 
 EPG Matching:
-  Channels found in EPG         : 184
-  Channels NOT found            : 26
+  Channels found in EPG         : 180
+  Channels NOT found            : 30
 
 --------------------------------------------------------------------------------
 FOUND CHANNELS (with EPG data)
@@ -115,7 +115,6 @@ Movie Sphere UK               GBBA33000557H                                     
 MyTime Movie Network          MyTimeMovieNetwork.us                               https://iptv-epg.org/files/epg-us.xml.gz, https://www.open-epg.com/files/unitedstates.xml.gz   
 NatureTime                    GB2100004H5                                         https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
 NBC News Now                  NBCNewsNow.us                                       https://iptv-epg.org/files/epg-us.xml.gz                                                       
-NBC Sport Now                 NBCSportsNOW.pluto                                  https://iptv-epg.org/files/epg-us.xml.gz                                                       
 NEW KFood                     plex.tv.NEW.KFOOD.plex                              https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 NEW KMovies                   USAJ30000122O                                       https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
 New KPOP                      USAJ3000013FJ                                       https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
@@ -126,8 +125,6 @@ Nickelodeon Asia              NickelodeonAsia.sg                                
 Now 90s00s                    374503                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 Oh My Ceria!                  OhMyCeria                                           https://raw.githubusercontent.com/AqFad2811/epg/main/epg.xml                                   
 Okey TV                       370134                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
-Paramount Movie Channel       ParamountMovieChannel.pluto                         https://iptv-epg.org/files/epg-us.xml.gz                                                       
-PGA Tour                      PGATOUR.pluto                                       https://iptv-epg.org/files/epg-us.xml.gz                                                       
 Pro Fight League              PFLMMA.us                                           https://www.open-epg.com/files/unitedstates.xml.gz                                             
 Quran (Mecca)                 524012                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 Rakuten Top Movies UK         GB2600018PD                                         https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
@@ -174,7 +171,6 @@ Tennis TV                     6627621d56fc840008e47c90                          
 Tennis TV 2                   TennisTV247.us                                      https://iptv-epg.org/files/epg-us.xml.gz, https://www.open-epg.com/files/unitedstates.xml.gz   
 Tennis+                       plex.tv.Tennis+.plex                                https://epgshare01.online/epgshare01/epg_ripper_ALL_SOURCES1.xml.gz                            
 Terra Mater Wild              DEAJ32000012H                                       https://i.mjh.nz/SamsungTVPlus/all.xml.gz                                                      
-TNA Wresling                  TNAWrestling.pluto                                  https://iptv-epg.org/files/epg-us.xml.gz                                                       
 TNT Sports 1                  400477                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 TNT Sports 2                  400480                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
 TNT Sports 3                  400479                                              https://raw.githubusercontent.com/mohdzufar/IPTV/refs/heads/main/EPG/epg.xml.gz                
@@ -204,34 +200,38 @@ Yahoo! Finance                YahooFinance.us                                   
 --------------------------------------------------------------------------------
 MISSING CHANNELS (have tvg-id but no EPG data)
 --------------------------------------------------------------------------------
-Channel Name                   ID                          
------------------------------------------------------------
-Bein Xtra 2                    beINSportsXtra2.qa          
-Bollywood                      Bollywood.ro                
-CCTV-Golf & Tennis             CCTVGolfTennis.cn           
-Golf Channel (Latin America)   GolfChannelLatinAmerica.us  
-Golf Kingdom                   30AGolfKingdom.us           
-GolfPass                       PK24.us                     
-KPOP Mix                       KpopMix.ar                  
-meWATCH LIVE 1                 meWATCHLIVE1.sg             
-Music India                    MusicIndia.uk               
-Music Japan                    MusicJapanTV.jp             
-One Golf                       OneGolf.pk                  
-RTM Fitrah                     479449                      
-RTM World                      547581                      
-Salam Baitullah 2026           SalamBaitullahTV.my         
-SelangorTV                     SelangorTV.my               
-Sky Sports Arena               Sky Sport Arena.it          
-Song TV                        SongTV.id                   
-Sports Connect                 SportsConnect.za            
-SukeTV                         SukeTV.my                   
-Totalmusic                     Totalmusic.uk               
-Totalmusic 00s                 Totalmusic2000s.uk          
-TV6                            370131                      
-TVBS Asia                      412193                      
-UFC 1                          446965                      
-Wild Earth                     405628                      
-ZooMoo                         ZooMoo.sg                   
+Channel Name                   ID                           
+------------------------------------------------------------
+Bein Xtra 2                    beINSportsXtra2.qa           
+Bollywood                      Bollywood.ro                 
+CCTV-Golf & Tennis             CCTVGolfTennis.cn            
+Golf Channel (Latin America)   GolfChannelLatinAmerica.us   
+Golf Kingdom                   30AGolfKingdom.us            
+GolfPass                       PK24.us                      
+KPOP Mix                       KpopMix.ar                   
+meWATCH LIVE 1                 meWATCHLIVE1.sg              
+Music India                    MusicIndia.uk                
+Music Japan                    MusicJapanTV.jp              
+NBC Sport Now                  NBCSportsNOW.pluto           
+One Golf                       OneGolf.pk                   
+Paramount Movie Channel        ParamountMovieChannel.pluto  
+PGA Tour                       PGATOUR.pluto                
+RTM Fitrah                     479449                       
+RTM World                      547581                       
+Salam Baitullah 2026           SalamBaitullahTV.my          
+SelangorTV                     SelangorTV.my                
+Sky Sports Arena               Sky Sport Arena.it           
+Song TV                        SongTV.id                    
+Sports Connect                 SportsConnect.za             
+SukeTV                         SukeTV.my                    
+TNA Wresling                   TNAWrestling.pluto           
+Totalmusic                     Totalmusic.uk                
+Totalmusic 00s                 Totalmusic2000s.uk           
+TV6                            370131                       
+TVBS Asia                      412193                       
+UFC 1                          446965                       
+Wild Earth                     405628                       
+ZooMoo                         ZooMoo.sg                    
 
 --------------------------------------------------------------------------------
 DUPLICATE TVG-IDS
